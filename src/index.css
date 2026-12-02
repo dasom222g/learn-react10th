@@ -5,3 +5,17 @@
   background-color: #aafeff;
   display: inline-block;
 }
+
+/* 등급: 실버, 골드, 다이아몬드, 챌린저 */
+.tier-silver {
+  background-color: silver;
+}
+.tier-gold {
+  background-color: gold;
+}
+.tier-diamond {
+  background-color: #bbe3ff;
+}
+.tier-challenger {
+  background-color: plum;
+}
